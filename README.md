@@ -1,9 +1,13 @@
 # UAS-mobile
 
 Project Pemrograman Mobile-1 
+
 Nama project: Shake
+
 NIM: 312410484
+
 Nama: Faiq Zainal Ridho
+
 Kelas: TI.24.A.5
 
 1.	Splash Screen
